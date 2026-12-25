@@ -1,0 +1,30 @@
+# Maven
+target/
+.mvn/timing.properties
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# IDE and operating system files
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Runtime data
+*.pid
+*.hprof
+
+# Python
+__pycache__/
+*.pyc
