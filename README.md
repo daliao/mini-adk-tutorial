@@ -27,7 +27,7 @@ mini-adk-tutorial/
 环境要求：**Python 3.10+**
 
 ```bash
-git clone https://github.com/<你的用户名>/mini-adk-tutorial.git
+git clone https://github.com/daliao/mini-adk-tutorial.git
 cd mini-adk-tutorial
 
 # 1. 运行核心 ReAct 引擎 + 4级作用域 State + 删库安全护栏演示
@@ -80,3 +80,8 @@ adk web --port 8000
 如果你在学习过程中实现了文末的课后练手题（如 `LoopAgent`、并发工具调用、`BaseTool` 抽象重构），非常欢迎提交 PR 或在 Issue 中交流！
 
 如果这份笔记对你有帮助，欢迎点个 ⭐ **Star** 支持一下~
+
+
+--- 
+
+声明：本项目为个人学习 Google ADK 的开源教学笔记与精简复刻实现，非 Google 官方项目。

@@ -4,8 +4,9 @@ target/
 
 # Secrets and local environment
 .env
-.env.*
+*.env
 !.env.example
+
 
 # Logs
 *.log
@@ -28,3 +29,8 @@ Thumbs.db
 # Python
 __pycache__/
 *.pyc
+
+.venv/
+.adk/
+*.db
+*.sqlite
