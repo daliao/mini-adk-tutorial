@@ -142,7 +142,7 @@ def security_guardrail(tool: FunctionTool | None, args: dict[str, Any], ctx: Too
 👉 观察：temp:raw_temp_c 已自动销毁；user:last_city 跨会话保留到了 sess_002！
 ```
 
-![运行mini_adk结果](images/run-adk-snapshot.png)
+![运行mini_adk结果](./images/run-adk-snapshot.png)
 
 不仅如此，由于我们做了 `BaseLlm` 抽象层，想把里面的 `DemoMockLlm` 换成真实的 **OpenAI / DeepSeek / 通义千问**，只需要写一个 **25 行的 `OpenAiLlm` 子类**，一行 Agent 和 Runner 代码都不用改！（适配器代码也放在仓库里了）
 
