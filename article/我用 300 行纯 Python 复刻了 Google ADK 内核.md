@@ -72,7 +72,7 @@ class Runner:
 3. 协程恢复，下游 `writer_agent` 启动时，`session.state` 里已经是热乎的最新数据了！
 
 > _[Agent yield 暂停 -> Runner 落盘更新 -> 唤醒下游的时序简图]_
-![agent时序图](images/agent-timeseq.png)
+![agent时序图](./images/agent-timeseq.png)
 
 ---
 

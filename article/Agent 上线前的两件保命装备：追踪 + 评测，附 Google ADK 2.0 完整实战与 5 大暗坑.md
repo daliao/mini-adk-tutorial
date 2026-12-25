@@ -70,7 +70,7 @@ EvalCase(
 
 运行 `python mini_adk_v3_ops.py`，我们故意构造了一条参数错误用例，立刻能看到精准的 Diff 诊断报告 + 毫秒级调用链瀑布流，以及 CI 门禁阻断效果：
 
-![运行mini_adk_v3结果](images/run-adk-v3-snapshot.png)
+![运行mini_adk_v3结果](./images/run-adk-v3-snapshot.png)
 
 ---
 
@@ -131,7 +131,7 @@ root_agent = Workflow(
 - 点 **Trace 面板**：能看到 `check_policy` 和 `check_budget` 并行重叠执行的真实耗时瀑布图。
 - 点 **Eval 面板**：把一条聊得完美的对话直接点一下存成 `.evalset.json`，下次直接命令行 `adk eval` 跑回归！
 
-![运行mini_adk_v4结果](images/run-adk-v4-snapshot.png)
+![运行mini_adk_v4结果](./images/run-adk-v4-snapshot.png)
 
 ---
 

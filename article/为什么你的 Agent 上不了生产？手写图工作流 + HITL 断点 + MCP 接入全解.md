@@ -117,7 +117,7 @@ if isinstance(result, Interrupt):
 
 本地运行 `python mini_adk_v2.py`，你可以直观看到第一阶段挂起落盘、第二阶段精准续跑并自动清空 Checkpoint 的全过程：
 
-![运行mini_adk_v2结果](images/run-adk-v2-snapshot.png)
+![运行mini_adk_v2结果](./images/run-adk-v2-snapshot.png)
 
 ---
 
