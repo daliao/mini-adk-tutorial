@@ -72,6 +72,7 @@ adk web --port 8000
 - **第 2 篇**：[我用 300 行纯 Python 复刻了 Google ADK 内核！](/article/我用%20300%20行纯%20Python%20复刻了%20Google%20ADK%20内核.md)
 - **第 3 篇**：[为什么你的 Agent 上不了生产？手写图工作流 + HITL 断点 + MCP 接入全解](/article/为什么你的%20Agent%20上不了生产？手写图工作流%20+%20HITL%20断点%20+%20MCP%20接入全解.md)
 - **第 4 篇**：[Agent 上线前的两件保命装备：追踪 + 评测，附 Google ADK 2.0 完整实战与 5 大暗坑](/article/Agent%20上线前的两件保命装备：追踪%20+%20评测，附%20Google%20ADK%202.0%20完整实战与%205%20大暗坑.md)
+- **第 5 篇 (番外篇)**：[用 Agent 自动造 Agent！Google 开源 agents-cli 实战：给 Claude Code / Codex 装上 ADK 专家技能](/article/Google%20开源%20agents-cli%20实战.md)
 
 --- 
 
