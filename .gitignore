@@ -34,3 +34,6 @@ __pycache__/
 .adk/
 *.db
 *.sqlite
+
+agent-harness/demo_workspace/
+
